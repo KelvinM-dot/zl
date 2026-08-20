@@ -14,7 +14,7 @@ Zhiliao connects intelligent chat, conversation memory, a knowledge network, and
 
 ## Try it now
 
-Open **[https://zl.3tdl.cn](https://zl.3tdl.cn)**, sign up or sign in, and start—no client install required.
+Open **[https://zl.3tdl.top](https://zl.3tdl.top)**, sign up or sign in, and start—no client install required.
 
 A good first pass: ask a question or attach a file → save highlights to Memory / Smart Read & Write → send outbound from Delivery Hub when needed.
 
@@ -58,7 +58,6 @@ Zhiliao can run on the enterprise side. This repository **does not** provide ins
 Please tell us: approximate user scale, intended environment (cloud / on-premises), and models you already use or plan to use.
 
 - WeChat: `T3DLVision`
-- Phone: `18515121180`
 
 ---
 
@@ -66,7 +65,7 @@ Please tell us: approximate user scale, intended environment (cloud / on-premise
 
 | What you want | Where to go |
 |---------------|-------------|
-| Try the product | [https://zl.3tdl.cn](https://zl.3tdl.cn) |
+| Try the product | [https://zl.3tdl.top](https://zl.3tdl.top) |
 | Understand capabilities | “Features” above |
 | Private deployment | “Requirements” above + WeChat / phone |
 | Source code or installer | Not provided in this repository |
